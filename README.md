@@ -48,7 +48,7 @@ test/
 Clone the repository and install dependencies:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/SafreenaMisriya/Customer-Directory-App.git
 cd customer_directory
 flutter pub get
 flutter run
